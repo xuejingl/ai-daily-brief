@@ -1,29 +1,28 @@
 window.BRIEF = {
-  date: "2026-11-28",
-  vibe: "周末 AI 主线落在专用芯片加速、多智能体训练与具身系统实测，同时金融与出口治理继续收紧。",
+  date: "2026-11-29",
+  vibe: "周末 AI 焦点从模型规模转向可验证的智能体能力：记忆、工具执行、端云协同与芯片适配都在用更细的指标补齐可靠性。",
   metrics: [
     { label: "精选动态", value: "10", detail: "官方发布与论文原文" },
-    { label: "视频生成", value: "22–23秒", detail: "10 秒带声画面" },
-    { label: "文档推理", value: "7.62×", detail: "H200 单并发加速" },
-    { label: "自动驾驶", value: "76.5%", detail: "遮挡行人无碰撞率" }
+    { label: "记忆幻觉", value: "≤1.5%", detail: "TASK 十组实验上限" },
+    { label: "在线智能体", value: "-26.3%", detail: "动态第一视角成功率差" },
+    { label: "RTL 修复", value: "51/63", detail: "通过完整检查的运行" }
   ],
   categories: [
-    { label: "产业", value: 2 },
-    { label: "工具", value: 2 },
-    { label: "研究", value: 2 },
-    { label: "政策", value: 2 },
-    { label: "芯片", value: 2 }
+    { label: "研究", value: 4 },
+    { label: "工具", value: 3 },
+    { label: "芯片", value: 2 },
+    { label: "政策", value: 1 }
   ],
   stories: [
-    { rank: 1, category: "芯片", title: "Trainium3 跑通 LTX-2.5 视频生成", summary: "Hugging Face 在半台 trn3.48xlarge 上用 32 个 NeuronCore 生成 10 秒 2048×1024 带声视频，模型加载后耗时 22–23 秒。", impact: "专用 AI 加速器已能承接高分辨率多模态生成，并以张量与序列并行逼近商业 API 的端到端速度。", source: "Hugging Face", url: "https://huggingface.co/blog/video-trainium3", hot: true },
-    { rank: 2, category: "产业", title: "Anthropic 将 Messages API 迁至 Rust", summary: "Claude 协助把核心 API 从 Python 迁到 Rust，并用生产流量影子验证新旧行为一致性。", impact: "迁移让每次请求 CPU 用量降低约 70%、首 token 中位延迟下降约 20%，展示智能体参与高风险生产重写的可行路径。", source: "Anthropic", url: "https://www.anthropic.com/research/migrating-api-to-rust", hot: true },
-    { rank: 3, category: "产业", title: "RoboRSI-27B 走出模拟器", summary: "SenseTime 的 270 亿参数模型可在 VLA 与代码控制间自主切换，并以同一组模拟训练权重驱动实体机械臂。", impact: "模型在实体叠块中 10 次成功 9 次、抓放成功 6 次，显示低成本机器人策略可通过模拟训练直接迁移。", source: "SenseTime", url: "https://sensetime.com/en/news/sensenova-roborsi-27b-full-release-20261126-1138", hot: true },
-    { rank: 4, category: "政策", title: "英格兰银行警示 AI 金融联动风险", summary: "最新金融稳定报告指出，AI 融资正跨越股票、债券与私募信贷，且结构日益复杂、循环和不透明。", impact: "报告预计超大规模云厂商 2026 年发债超过 3050 亿美元，AI 冲击更可能从单一资产传导至整个金融系统。", source: "Bank of England", url: "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026", hot: true },
-    { rank: 5, category: "工具", title: "Nemotron 3.5 Parse 开放数据与加速器", summary: "NVIDIA 发布近 1900 万条合成图表、表格和多语 OCR 数据，并开源微调方案与 DFlash2 推测解码器。", impact: "文档解析在单并发 H200 上提速 7.62 倍，为 RAG 与智能体处理复杂页面降低吞吐瓶颈。", source: "Hugging Face / NVIDIA", url: "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin", hot: true },
-    { rank: 6, category: "研究", title: "REE 用百道开放题考科研智能体", summary: "REE 覆盖 5 大科学领域、23 个学科，让智能体在 12 小时内迭代改进真实研究起始方案。", impact: "Claude Opus 5.5 与 GPT-6.1 Sol 分别在 86% 和 81% 的任务上超过专家方案，为自主科研提供统一过程评测。", source: "arXiv", url: "https://arxiv.org/abs/2611.34646", hot: true },
-    { rank: 7, category: "工具", title: "多智能体协作进入可训练阶段", summary: "Hugging Face 用四个共享模型的智能体和可验证任务，演示如何训练沟通协议并评估群体表现。", impact: "多智能体增益不再只依赖提示工程，而可作为独立能力接受强化训练、归因和复现实验。", source: "Hugging Face", url: "https://huggingface.co/blog/training-swarms" },
-    { rank: 8, category: "芯片", title: "llama.cpp 上线 AMD 推理基准看板", summary: "公开看板持续追踪 Ryzen 与 Radeon 上不同模型、量化和 llama.cpp 构建的提示处理及生成吞吐。", impact: "开发者可用公开工作流和原始数据定位本地推理回归，更透明地比较 AMD 硬件与软件优化。", source: "Hugging Face / ggml", url: "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench" },
-    { rank: 9, category: "研究", title: "失败数据飞轮补强自动驾驶 VLA", summary: "研究团队按失败地图迭代生成训练场景，五轮后将 ReCogDrive 遮挡行人测试的无碰撞率从 39.0% 提至 76.5%。", impact: "没有大规模实车车队的团队，也可能用定向合成数据和闭环评测补齐具身模型的长尾行为。", source: "arXiv", url: "https://arxiv.org/abs/2611.34698" },
-    { rank: 10, category: "政策", title: "美国启动 AI 出口按需联盟通道", summary: "美国商务部在 American SI Exports Program 下设立 On-Demand Consortia，为具体海外项目组织企业联合申报。", impact: "11 月 30 日起滚动收件的机制，把 AI 全栈出口从单项许可推进到政府协调的项目级产业联盟。", source: "U.S. Department of Commerce", url: "https://public-inspection.federalregister.gov/2026-24107.pdf" }
+    { rank: 1, category: "政策", title: "UNESCO 把人权置于 AI 治理中心", summary: "UNESCO 梳理隐私、歧视、表达自由与劳动权等风险，主张以人权影响评估贯穿 AI 全生命周期。", impact: "治理讨论从抽象伦理转向可审计的权利保障，为公共部门和企业部署提供更明确的问责框架。", source: "UNESCO", url: "https://www.unesco.org/en/articles/artificial-intelligence-and-human-rights-protecting-human-dignity-age-ai", hot: true },
+    { rank: 2, category: "研究", title: "TASK 把智能体记忆写进激活与权重", summary: "TASK 将文本笔记、激活引导和可移除知识编辑绑定到同一地址，把十组模型与数据集的记忆忽略幻觉压到 1.5% 以下。", impact: "外部记忆不再只靠检索拼接，模型可按查询决定采用新记忆还是保留原知识。", source: "arXiv", url: "https://arxiv.org/abs/2611.34762", hot: true },
+    { rank: 3, category: "工具", title: "ExtractBench Pro 专测文档长尾", summary: "新基准用 100 份合成真实文档评测 10 个编码智能体和 8 组抽取 API，最佳系统完整无错率仍不超过 61%。", impact: "结果揭示图表关系和文档特定定义仍是自动抽取瓶颈，也给成本与准确率选型提供统一标尺。", source: "arXiv", url: "https://arxiv.org/abs/2611.33791", hot: true },
+    { rank: 4, category: "研究", title: "ZeroHero 从零训练 5000 万参数智能体", summary: "ZeroHero 用大模型成功轨迹预训练小智能体，再以 PPO 和推理对齐在三类多步环境中后训练。", impact: "不到 5000 万参数的专用智能体可在 WebShop 接近专家，并在部分环境超过示范策略，显著降低交互任务门槛。", source: "arXiv", url: "https://arxiv.org/abs/2611.34635", hot: true },
+    { rank: 5, category: "工具", title: "知识库也能做“梯度下降”", summary: "Knowledge-Base Gradient Descent 根据问答误差提出结构编辑，重建知识库并只保留能降低损失的改动。", impact: "RAG 优化从调分块和提示词扩展到自动学习图谱模式与文档链接结构，但也暴露对训练问题分布过拟合的风险。", source: "arXiv", url: "https://arxiv.org/abs/2611.34841" },
+    { rank: 6, category: "研究", title: "确定性编辑挑战 LLM 权重编程", summary: "FWSP 用探测、定位和闭式算子替代大模型优化器，盲路由准确率达到 83.3%，对照 27B 模型为 33.3%。", impact: "一部分模型编辑可被可复现的代数流程取代，减少额外推理成本并更清楚地标出需要 LoRA 的能力边界。", source: "arXiv", url: "https://arxiv.org/abs/2611.34612" },
+    { rank: 7, category: "研究", title: "EgoUseBench 考验动态第一视角智能体", summary: "基准从 74 小时真实第一视角录像构建 693 个任务，要求智能体随观察、用户要求和网页状态变化调整行动。", impact: "在线场景平均成功率比明确指令的电脑操作低 26.3%，说明穿戴式智能体的核心难题是持续校准意图而非单次识别。", source: "arXiv", url: "https://arxiv.org/abs/2611.34466" },
+    { rank: 8, category: "工具", title: "JOVE ICE 让 AI 眼镜按意图分流", summary: "框架在眼镜、手机边缘端与云之间动态路由任务，使首 token 时间减少约 13%、token 用量降低逾 11%。", impact: "超过 30% 的简单设备控制可留在本地执行，为可穿戴智能体降低延迟、云成本和隐私暴露。", source: "arXiv", url: "https://arxiv.org/abs/2611.33735" },
+    { rank: 9, category: "芯片", title: "REFORGE 用多重验证修 RTL", summary: "REFORGE 把语法、仿真、形式验证、安全扫描及功耗性能面积分析串成闭环，使通过完整检查的 CirFix 运行从 32/63 升至 51/63。", impact: "单看测试台会把修复量夸大 3.9 倍，芯片设计智能体必须保留逐阶段证据才能进入工程流程。", source: "arXiv", url: "https://arxiv.org/abs/2611.33748", hot: true },
+    { rank: 10, category: "芯片", title: "Trainium3 跑通 LTX-2.5 声画生成", summary: "Hugging Face 用 32 个 NeuronCore 在约 22–23 秒内生成 10 秒、2048×1024 的带声视频。", impact: "专用加速器已能通过张量与序列并行承接高分辨率多模态生成，为 GPU 之外的推理部署增加可验证路线。", source: "Hugging Face", url: "https://huggingface.co/blog/video-trainium3" }
   ]
 };
