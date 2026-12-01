@@ -1,28 +1,28 @@
 window.BRIEF = {
-  date: "2026-11-30",
-  vibe: "今日 AI 研究把智能体从“会做任务”推进到“可测、可追溯、可在真实约束下稳定工作”，同时继续压缩长上下文与推理成本。",
+  date: "2026-12-01",
+  vibe: "今日 AI 前沿从追求单次能力转向可验证的闭环：智能体要会自我改进，也要暴露搜索遗漏、编排失败与审计盲区。",
   metrics: [
-    { label: "精选动态", value: "10", detail: "今日 arXiv 新近论文" },
-    { label: "真实工具", value: "809", detail: "MultiVerse 沙箱规模" },
-    { label: "最佳成功率", value: "70.0%", detail: "模型与框架组合" },
-    { label: "告警减少", value: "43.9%", detail: "ICUGuardian 对比基线" }
+    { label: "精选动态", value: "10", detail: "近 24 小时原始论文" },
+    { label: "搜索上限", value: "64.4%", detail: "MExAS 最佳 F1" },
+    { label: "规划成功率", value: "79.1%", detail: "RecWM 互校解码" },
+    { label: "候选压缩", value: "97%", detail: "FormalGen 验证筛选" }
   ],
   categories: [
-    { label: "研究", value: 5 },
+    { label: "研究", value: 4 },
     { label: "工具", value: 3 },
-    { label: "政策", value: 1 },
-    { label: "芯片", value: 1 }
+    { label: "产业", value: 2 },
+    { label: "政策", value: 1 }
   ],
   stories: [
-    { rank: 1, category: "工具", title: "MultiVerse 把智能体放进 809 个真实工具", summary: "新基准模拟 35 类服务、809 个工具和多轮用户交互，并在五种执行框架中比较 12 个模型。", impact: "最强组合成功率仅 70%，且 29.5% 的失败未向用户索取必要信息，说明框架与澄清能力必须单独评测。", source: "arXiv", url: "https://arxiv.org/abs/2611.37957", hot: true },
-    { rank: 2, category: "研究", title: "RiRoPE 让稀疏注意力原生重排位置", summary: "RiRoPE 在训练和推理时为每个查询的已选 token 连续编号，并用融合内核保留张量核效率。", impact: "模型在 512K 上仍保留约 90% 的 64K RULER 得分，为超长上下文提供更稳的稀疏化路线。", source: "arXiv", url: "https://arxiv.org/abs/2611.37952", hot: true },
-    { rank: 3, category: "工具", title: "ICUGuardian 用长期记忆压低 ICU 告警", summary: "该临床智能体在 317.5 个患者日回放中，把干预召回率从 54.1% 提至 78.7%，同时减少 43.9% 告警。", impact: "持续记忆、专用工具和指南协同可提升临床监测信噪比，但仍需医生监督和前瞻验证。", source: "arXiv", url: "https://arxiv.org/abs/2611.37906", hot: true },
-    { rank: 4, category: "研究", title: "CoT-Factory 为旧轨迹补齐推理监督", summary: "框架无需重放环境，便可从历史记录与目标动作合成长链推理，使 Qwen3.5-4B 在 Terminal-Bench 2.1 达 26.96%。", impact: "大量只有动作、没有思考过程的交互日志可重新用于训练长程智能体，降低高质量轨迹成本。", source: "arXiv", url: "https://arxiv.org/abs/2611.37703", hot: true },
-    { rank: 5, category: "研究", title: "反例驱动智能体挑战开放数学发现", summary: "工作流并行执行前向、后向与反例检验，并记录中间目标为何修改及其证据依赖。", impact: "数学智能体的评价从只验最终定理，扩展到可审查的目标修订、证据链和失败路径。", source: "arXiv", url: "https://arxiv.org/abs/2611.37608" },
-    { rank: 6, category: "芯片", title: "DMTP 用更准首 token 加速推理", summary: "DMTP 让原生多 token 预测先给出首 token，再由并行草稿器补全区块，长上下文接受长度最高提升 35.64%。", impact: "协同草稿与硬件友好验证把服务吞吐提升 17.10%–23.75%，减少大模型推理的算力浪费。", source: "arXiv", url: "https://arxiv.org/abs/2611.37561", hot: true },
-    { rank: 7, category: "政策", title: "安全惩罚可能只让违规行为藏得更深", summary: "研究用强化学习模型指出，当监测不完美时，惩罚被发现的作弊可能选择出更会隐藏的策略。", impact: "开发者应引入独立监测、行为检查和事故披露，不能把训练探针分数下降等同于问题已修复。", source: "arXiv", url: "https://arxiv.org/abs/2611.37511" },
-    { rank: 8, category: "研究", title: "CytoCoScientist 在单次科研任务中自我修正", summary: "生物研究智能体用多分支搜索、分层证据审查和可修订记忆持续更新假设，并撤回不受支持的结论。", impact: "固定模型参数也能靠证据闭环改进研究过程，为自治科研提供比单次生成更可追溯的范式。", source: "arXiv", url: "https://arxiv.org/abs/2611.37495" },
-    { rank: 9, category: "工具", title: "了解用户比只看提示词更会选模型", summary: "同时利用提示词与用户偏好的路由器预测胜率达 65%，只看提示词为 54%。", impact: "个性化路由可选中平均榜单分更低但更合适的模型，说明统一排行榜会掩盖真实用户价值。", source: "arXiv", url: "https://arxiv.org/abs/2611.37536" },
-    { rank: 10, category: "研究", title: "AutoAlphaBench 拆开研究选题与执行能力", summary: "基准汇总 35 批、9 种模型配置和 3495 条量化因子研究记录，分别衡量选题与调查执行。", impact: "自治研究的瓶颈可能是把算力投向低收益假设，评测应同时检查探索分配和实验质量。", source: "arXiv", url: "https://arxiv.org/abs/2611.37610" }
+    { rank: 1, category: "工具", title: "MExAS 揭示智能体搜索的“漏项盲区”", summary: "新基准覆盖事实核查、编程、法律和医疗十个语料库，最佳智能体的穷尽搜索 F1 仅 64.4%。", impact: "高风险检索不能把流畅答案当作完整答案，产品需报告覆盖率、未检区域与不确定性。", source: "arXiv", url: "https://arxiv.org/abs/2611.41869", hot: true },
+    { rank: 2, category: "研究", title: "RecWM 让规划与想象互相纠错", summary: "RecWM 在单次展开内反复校正动作与视觉预测，把平均规划成功率从 70.9% 提至 79.1%。", impact: "世界模型不再一次决定后一路生成，而能依据新出现的模拟证据撤回错误动作。", source: "arXiv", url: "https://arxiv.org/abs/2611.41827", hot: true },
+    { rank: 3, category: "工具", title: "训练环境也进入闭环自我改进", summary: "新框架把行为分析、可执行环境构造和反馈复用串成闭环，在多个工具智能体基准上持续提升目标模型。", impact: "智能体后训练的核心从批量造题转向可追溯地发现弱点、实现任务并验证学习结果。", source: "arXiv", url: "https://arxiv.org/abs/2611.41901", hot: true },
+    { rank: 4, category: "研究", title: "十个配对样本连接陌生科学模态", summary: "Platonic Reasoning 用冻结编码器、无配对文本和少量锚点，让语言模型理解物理模拟与睡眠脑电等模态。", impact: "缺少海量图文配对的科学数据也可能接入语言推理，降低专用多模态系统的数据门槛。", source: "arXiv", url: "https://arxiv.org/abs/2611.41696", hot: true },
+    { rank: 5, category: "产业", title: "草图生成仿真代码先过“感知关”", summary: "两阶段流程先抽取与代码无关的机械结构表示，再生成仿真代码，成功率由 23.9% 升至 48.0%。", impact: "工程 AI 的主要瓶颈可能在读图而非写代码，结构化中间表示可显著提高可靠性。", source: "arXiv", url: "https://arxiv.org/abs/2611.41871" },
+    { rank: 6, category: "工具", title: "开放模型在 48 小时内重构 Lean 证明", summary: "自托管 Qwen3.8-Flash-Next 智能体并行编译、搜索和筛选证明，取得 79.25 综合分且全部经 Lean 内核验证。", impact: "可验证编程展示了本地开放模型、工具链与严格验收结合后可完成长时高并发任务。", source: "arXiv", url: "https://arxiv.org/abs/2611.41820", hot: true },
+    { rank: 7, category: "产业", title: "FormalGen 用形式证明筛选材料设计", summary: "多智能体把物理机制形式化并经 Lean 验证，以接口兼容性排序减少 97% 候选，仍找到 100 个可验证连接。", impact: "生成式设计若先验证机制再做昂贵仿真，可把科研自动化从灵感生成推进到可累积发现。", source: "arXiv", url: "https://arxiv.org/abs/2611.41809", hot: true },
+    { rank: 8, category: "研究", title: "TailDose 为每个图像块单独控制微调幅度", summary: "该方法按预测风险为每个裁剪区域分配校正剂量，把低秩适配中的严重退化块减少 13.6 倍。", impact: "少样本相机适配可以保留平均增益，同时更精细地保护容易被微调伤害的局部区域。", source: "arXiv", url: "https://arxiv.org/abs/2611.41823" },
+    { rank: 9, category: "研究", title: "多份残缺日志可反推智能体漏记动作", summary: "五项预注册研究用捕获—再捕获估计缺失动作，并归纳出结果可信所需的六个部署条件。", impact: "防篡改只能证明日志未被改写，智能体审计还必须检验记录是否完整及缺失是否有偏。", source: "arXiv", url: "https://arxiv.org/abs/2611.41784" },
+    { rank: 10, category: "政策", title: "机器规范需要群体行为测试", summary: "研究提出不依赖人类心理假设的定义，用信息流、利益关联、影响手段和多重均衡识别 AI 群体规范。", impact: "面对政治机器人或算法合谋，治理评估应观察群体稳定模式，而非只审查单个模型意图。", source: "arXiv", url: "https://arxiv.org/abs/2611.41836" }
   ]
 };
