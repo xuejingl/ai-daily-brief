@@ -1,29 +1,29 @@
 window.BRIEF = {
-  date: "2026-12-02",
-  vibe: "今日 AI 前沿同时向更快推理、更开放智能体与更贴近真实用户结果的评测推进，硬件、工具链和治理都在补齐落地短板。",
+  date: "2026-12-03",
+  vibe: "今日 AI 前沿一边把多模态能力压进端侧与机器人，一边用更扎实的评测、工作流安全和量子后密码迁移补齐落地底座。",
   metrics: [
     { label: "精选动态", value: "10", detail: "近 24–48 小时一手来源" },
-    { label: "推理速度", value: "2,200", detail: "Ergo 每秒输出 token" },
-    { label: "网页任务", value: "46.0%", detail: "MolmoWeb 2 完成率" },
-    { label: "语言落差", value: "17 分", detail: "语音智能体准确率差" }
+    { label: "深度评测", value: "83.0", detail: "Molmo 3 8B 得分" },
+    { label: "安全命中", value: "87%", detail: "NightFalcon 确认漏洞率" },
+    { label: "前沿需求", value: "3.5×", detail: "企业用户周请求增长" }
   ],
   categories: [
-    { label: "研究", value: 3 },
-    { label: "工具", value: 3 },
+    { label: "研究", value: 4 },
+    { label: "工具", value: 2 },
     { label: "产业", value: 2 },
     { label: "政策", value: 1 },
     { label: "芯片", value: 1 }
   ],
   stories: [
-    { rank: 1, category: "芯片", title: "Trainium3SR 用 SRAM 加速解码", summary: "AWS 发布 Trainium3SR，将 Trainium3 与专用 SRAM 芯片配合，使 Ergo 推理最高达到每秒 2,200 个输出 token。", impact: "把预填充与解码交给不同芯片，显示云厂商正用异构内存架构直接压缩大模型推理延迟。", source: "Amazon", url: "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip", hot: true },
-    { rank: 2, category: "产业", title: "OpenAI 与 AWS 扩大网络安全合作", summary: "符合条件的 Bedrock 客户可使用 GPT-6 Cyber 等模型，OpenAI 同时提供最高 2,500 万美元 AWS 抵扣与联合工程支持。", impact: "前沿安全模型正从独立产品变成云平台能力，采购、部署与漏洞处置流程会进一步合流。", source: "OpenAI", url: "https://openai.com/index/openai-aws-reinvent-2026/", hot: true },
-    { rank: 3, category: "研究", title: "CellGemma 虚拟预测细胞药物反应", summary: "Google DeepMind 开放 E4B 生物模型 CellGemma，用近 2 万个基因专用 token 预测细胞对药物等干预的响应。", impact: "单工作站可运行的大规模虚拟筛选，有望更早淘汰无效方案并降低癌症药物发现的实验成本。", source: "Google DeepMind", url: "https://deepmind.google/models/gemma/cellgemma/", hot: true },
-    { rank: 4, category: "工具", title: "MolmoWeb 2 开放视觉网页智能体全栈", summary: "Ai2 发布 4B 至 27B 模型、训练数据与代码，27B 在 Odysseys 复杂浏览任务上完整完成率达 46.0%。", impact: "开放权重加上可复现强化学习配方，让团队能在自己的站点和流程上继续训练浏览智能体。", source: "Hugging Face / Ai2", url: "https://huggingface.co/blog/allenai/molmoweb2", hot: true },
-    { rank: 5, category: "工具", title: "多语言评测揭开语音智能体落差", summary: "EVA-Multilingual 覆盖 213 个企业场景与 9 种语言，六套系统在非英语准确率上平均比英语低 17 分。", impact: "只看英语分数会系统性高估全球部署质量，产品验收需要逐语言测试工具调用、数字与专名处理。", source: "Hugging Face / ServiceNow", url: "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual", hot: true },
-    { rank: 6, category: "工具", title: "CUGA 不换模型也能翻倍多跳成功率", summary: "IBM 仅调整工具筛选、逐步函数调用与答案管线，就让 GPT-OSS-120B 的 VAKRA 多跳成功率由 19% 升至 52.8%。", impact: "企业智能体的性能瓶颈常在编排层，配置化改造可比换模型更低成本且更易回归测试。", source: "Hugging Face / IBM", url: "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra" },
-    { rank: 7, category: "政策", title: "美国更新远程算力出口合规指引", summary: "美国商务部 BIS 更新 FAQ，说明数据中心向境外客户提供受控先进计算资源时的授权要求。", impact: "AI 算力出口管制正从实体芯片延伸到远程访问，云服务商必须把客户、地点与用途核验嵌入交付。", source: "U.S. BIS", url: "https://www.bis.gov/media/documents/faq-12.1.2026.pdf", hot: true },
-    { rank: 8, category: "研究", title: "Freehand 让强模型少受编排框架束缚", summary: "微软研究称简化为 shell、记忆与计量器后，Freehand 在 11 项设置中平均高 5.1 分、成本低 49%。", impact: "随着模型能力增强，固定提示、工具与压缩策略可能反成瓶颈，智能体框架需要让模型动态分配流程。", source: "arXiv", url: "https://arxiv.org/abs/2612.02442", hot: true },
-    { rank: 9, category: "研究", title: "失败轨迹沉淀为机器人可复用技能", summary: "GigaEvo-Robotics 以进化搜索和成对回放迭代控制器，在 90 项 MIKASA-Robo-VLA 任务上达到 98.36% 成功率。", impact: "把失败、修复与技能库连续积累，可让长时机器人任务从一次性调参走向跨场景复用。", source: "arXiv", url: "https://arxiv.org/abs/2612.02290" },
-    { rank: 10, category: "产业", title: "PickGap 把公平审计落到用户所得答案", summary: "研究发现 AAVE 用户在 15 个设置中都收到更差答案，其中 12 个设置的传统分数审计反而判定有利。", impact: "奖励模型治理不能只比较分数偏差，还要检查排序选择是否让不同群体实际获得不同质量的回答。", source: "arXiv", url: "https://arxiv.org/abs/2612.02240" }
+    { rank: 1, category: "工具", title: "Molmo 3 开放 3D 视觉全栈", summary: "Ai2 发布 4B、8B 开放权重模型及数据与训练代码，统一深度、表面方向、3D 定位和具身推理能力。", impact: "开放模型在 Depth-Eval 达 83.0 分，让机器人、AR 与三维重建获得可定制的空间感知底座。", source: "Hugging Face / Ai2", url: "https://huggingface.co/blog/allenai/molmo3", hot: true },
+    { rank: 2, category: "产业", title: "NightFalcon 跨服务追踪业务漏洞", summary: "Intuit 与 OpenAI 开源安全智能体 NightFalcon，用代码图、业务规则和多智能体对抗复核复杂工作流。", impact: "其 87% 发现被确认并修复，说明带业务上下文的智能体可把跨仓库逻辑漏洞审查变成常规流程。", source: "OpenAI / Intuit", url: "https://openai.com/business/customer-stories/intuit", hot: true },
+    { rank: 3, category: "芯片", title: "IGX Thor 获机器人安全认证", summary: "NVIDIA 宣布 IGX Thor 机器人芯片获 TÜV Rheinland 安全认证，并发布 GR00T 2 与 Alpamayo 2 Edge 开放模型。", impact: "安全认证芯片、边缘模型与仿真训练栈合流，降低机器人从实验室进入工厂的合规和集成门槛。", source: "NVIDIA", url: "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/", hot: true },
+    { rank: 4, category: "工具", title: "VisionPsy2 把 VLM 压到 5 亿参数", summary: "Tether AI Research 发布 850M 与 490M 端侧视觉语言模型，后者在手机上约 2.9 秒响应、占用 0.8GB 内存。", impact: "小模型保留多图和多轮能力，推动视觉助手在无云端依赖的移动设备上实时运行。", source: "Hugging Face / QVAC", url: "https://huggingface.co/blog/qvac/visionpsy2-blog", hot: true },
+    { rank: 5, category: "产业", title: "企业前沿模型请求增长 3.5 倍", summary: "OpenAI 研究显示 4 月至 11 月企业活跃用户每周前沿推理模型请求增至 3.5 倍，总请求仅增至 1.4 倍。", impact: "技术岗位和能力提升更大的部门采用更快，表明企业采购正从调用量转向高难度任务价值。", source: "OpenAI Economic Research", url: "https://openai.com/index/the-demand-for-frontier-intelligence", hot: true },
+    { rank: 6, category: "政策", title: "八家科技公司推动后量子迁移", summary: "Amazon、Anthropic、Apple、Google、Microsoft、OpenAI 等联合支持美国政府加速采用 NIST 后量子密码标准。", impact: "跨平台同步表态把后量子迁移从长期规划推向基础设施行动，AI 服务商需提前盘点加密依赖与数据寿命。", source: "OpenAI 联合声明", url: "https://openai.com/index/joint-statement-post-quantum-cryptography", hot: true },
+    { rank: 7, category: "研究", title: "GPL 让桌面智能体真正看屏幕", summary: "Grounded Policy Learning 用反事实屏幕状态训练智能体，令 Qwen3.5-9B 的 OSWorld-Verified 成功率由 37.6% 升至 48.0%。", impact: "针对“凭任务猜动作”而非读取界面的弱点训练，可减少桌面自动化中合理但脱离当前状态的误操作。", source: "arXiv", url: "https://arxiv.org/abs/2612.04357", hot: true },
+    { rank: 8, category: "研究", title: "SpatialDarwin 自动进化空间推理流程", summary: "研究让视觉语言智能体自行进化提示、工具与代码，以少 12 倍以上 token 接近专家流程在 MMSI-Bench 的成绩。", impact: "冻结模型也能靠自动发现多视角匹配和光流工具补强空间推理，降低人工编排成本。", source: "arXiv", url: "https://arxiv.org/abs/2612.04338" },
+    { rank: 9, category: "研究", title: "AfterMath 一秒预测 21 帧三维运动", summary: "AfterMath 复用视频扩散骨干，以单次前向计算预测人类或机器人动作后的三维点轨迹，无需迭代去噪。", impact: "更快的动作条件世界预测可让多种机器人在执行前模拟物体运动，并从人类手势迁移操作意图。", source: "arXiv", url: "https://arxiv.org/abs/2612.04328", hot: true },
+    { rank: 10, category: "研究", title: "LLM 裁判会被可见答案带偏", summary: "对 19,269 道可执行验证的金融问答测试发现，裁判看到参考答案时会改变其实际衡量的对象。", impact: "模型一致性不等于标签正确，评测协议必须把裁判可见信息纳入控制并优先使用可验证答案。", source: "arXiv", url: "https://arxiv.org/abs/2612.04322" }
   ]
 };
