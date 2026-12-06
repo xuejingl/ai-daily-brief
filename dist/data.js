@@ -1,8 +1,8 @@
 window.BRIEF = {
-  date: "2026-12-05",
-  vibe: "周末 AI 主线仍是高效落地：端侧多模态、机器人压缩与可验证智能体并进，资本热度和芯片管制同步升温。",
+  date: "2026-12-06",
+  vibe: "周末新增发布较少，近 48 小时主线仍是端侧多模态、机器人压缩与可验证智能体，资本和芯片政策同步升温。",
   metrics: [
-    { label: "精选动态", value: "10", detail: "近 24–48 小时核验来源" },
+    { label: "精选动态", value: "10", detail: "截至 12 月 6 日核验" },
     { label: "原生上下文", value: "1M", detail: "Qwen 4 token 窗口" },
     { label: "模型压缩", value: "≈60%", detail: "Ash 相比 π0.5 缩小" },
     { label: "最新融资", value: "$3B+", detail: "Cognition 新一轮融资" }
