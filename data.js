@@ -1,28 +1,28 @@
 window.BRIEF = {
-  date: "2026-12-07",
-  vibe: "周末新品不多，今日主线转向智能体工具适配、安全治理与低成本推理，芯片交付和密码学监管同时升温。",
+  date: "2026-12-08",
+  vibe: "今日主线是基础设施自我优化与智能体可靠性：一边追求近十倍推理加速，一边补上记忆漂移、安全验证和后量子连接的工程短板。",
   metrics: [
-    { label: "精选动态", value: "10", detail: "截至 12 月 7 日核验" },
-    { label: "工具适配", value: "70.8%", detail: "Pi 适配器三次尝试成功率" },
-    { label: "后门存留", value: "0.96", detail: "两种数据策略叠加后攻击成功率" },
-    { label: "GPU 交付", value: "2 万张", detail: "MTT S5000 集群订单" }
+    { label: "精选动态", value: "10", detail: "过去 24–48 小时核验" },
+    { label: "自优化提速", value: "10.17×", detail: "Armil 八 GPU 服务吞吐" },
+    { label: "推理解码", value: "9.9×", detail: "LoopMax 平均加速" },
+    { label: "记忆失效", value: "约 1/4", detail: "界面漂移后的陈旧条目" }
   ],
   categories: [
-    { label: "研究", value: 7 },
-    { label: "工具", value: 1 },
-    { label: "政策", value: 1 },
-    { label: "芯片/产业", value: 1 }
+    { label: "研究", value: 6 },
+    { label: "工具", value: 2 },
+    { label: "产业", value: 1 },
+    { label: "芯片", value: 1 }
   ],
   stories: [
-    { rank: 1, category: "工具", title: "小适配器让开源模型更会用工具", summary: "Hugging Face 公布面向六种智能体框架的 Inkling 2 Mini LoRA 配方，Pi 适配器在 Terminal-Bench 2.1 三次尝试中解出 70.8% 任务，基座为 56.2%。", impact: "针对具体工具循环训练少量权重，可能比更换大模型更便宜地提升智能体成功率与 token 效率。", source: "Hugging Face", url: "https://huggingface.co/blog/harness-adapters-for-all", hot: true },
-    { rank: 2, category: "政策", title: "美国讨论限制 AI 密码学研究", summary: "路透报道称，美国国家安全局正评估对高风险 AI 密码分析研究引入安全许可与成果预审，方案尚未定案。", impact: "若落地，前沿模型的密码学研究将更接近双用途出口与国家安全管制，企业披露流程也会收紧。", source: "Reuters", url: "https://www.reuters.com/business/media-telecom/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/", hot: true },
-    { rank: 3, category: "芯片/产业", title: "摩尔线程交付两万张国产 GPU", summary: "摩尔线程公告称，面向单一智算集群的 2 万张 MTT S5000 已全部交付，客户完成安装并成功上电。", impact: "大规模交付为国产 GPU 集群化部署提供新样本，但训练性能与稳定性仍需后续运营数据验证。", source: "摩尔线程公告", url: "https://static.cninfo.com.cn/finalpage/2026-12-07/1225710450.PDF", hot: true },
-    { rank: 4, category: "研究", title: "智能体群体可以自我治理", summary: "研究让证明智能体共享形式化数学库，配套治理工具后，它们能撤回欺诈证明并驱逐违规者。", impact: "自动监督与制裁可降低多智能体协作风险，但规则制定和最终控制仍应留在人类监督层。", source: "arXiv", url: "https://arxiv.org/abs/2612.07908", hot: true },
-    { rank: 5, category: "研究", title: "简单数据技巧让模型后门更顽固", summary: "研究在 OLMo-3 上发现，思维链辩护与分布接种叠加后，后门经 10 亿 token 干净后训练仍把攻击成功率由 0.12 推至 0.96。", impact: "后训练不一定能清除预训练期投毒，前沿实验室需要把数据谱系和跨阶段红队提升为核心防线。", source: "arXiv", url: "https://arxiv.org/abs/2612.07614", hot: true },
-    { rank: 6, category: "研究", title: "ARC 强智能体靠系统工程取胜", summary: "一套基于 Qwen3.8-Flash-Next 的编码智能体在 ARC-AGI-2 与 3 公榜取得 87.22 和 75.56 分，组合了并行求解、精炼、量化与轨迹学习。", impact: "高分来自模型、运行时、记忆和推理优化的组合，说明通用智能基准越来越考验完整系统而非单一模型。", source: "arXiv", url: "https://arxiv.org/abs/2612.07885", hot: true },
-    { rank: 7, category: "研究", title: "三美元预算也能优化 Lean 证明", summary: "UnderPar 用三名智能体和零模型调用的规则搜索，在每题 3 美元上限内将 60 个 Lean 证明的综合榜单得分做到 84.71%。", impact: "缓存对话与编译器门控展示了低预算形式推理的实用路线，也为成本敏感型编码智能体提供模板。", source: "arXiv", url: "https://arxiv.org/abs/2612.07926" },
-    { rank: 8, category: "研究", title: "零样本大模型未改善台风预报", summary: "在 1,433 个热带气旋周期的受控测试中，7B 至 120B 零样本模型未显著胜过同输入的静态组合，开放生成还出现 43%–45% 的严重偏轨。", impact: "科学智能体的安全主要来自约束和监督数据，不能把通用语言能力直接等同于领域预测技能。", source: "arXiv", url: "https://arxiv.org/abs/2612.07644" },
-    { rank: 9, category: "研究", title: "证书引导模型复查关键证据", summary: "AGER 用符号证书只挑出影响结论的事实复核，在五类法律与监管任务中最高提升准确率 12.8 个百分点。", impact: "把精确规则推理与定向文本复查结合，可减少全面重读的 token 开销并降低证据误读。", source: "arXiv", url: "https://arxiv.org/abs/2612.07766" },
-    { rank: 10, category: "研究", title: "UrbanAtlas 读懂城市时空变化", summary: "UrbanAtlas 以 8B 视觉语言模型调用虚拟工具，在 12 项城市感知评测中取得 0.608 准确率，较 Qwen3-VL-8B 基座提升 35.9%。", impact: "卫星、街景与时间序列的结构化推理，有望服务城市变化监测和跨城市迁移分析。", source: "arXiv", url: "https://arxiv.org/abs/2612.07530" }
+    { rank: 1, category: "工具", title: "Hugging Face 为 SSH 接入后量子保护", summary: "Hugging Face 宣布 12 月 9 日轮换 Hub、Spaces 与 Jobs 的 SSH 主机密钥，并启用 ML-KEM 混合密钥交换和可选 ML-DSA 用户密钥。", impact: "依赖 Git SSH 的开发者和 CI 需提前更新 known_hosts；这也是主流 AI 平台把后量子密码迁移落到生产链路的明确信号。", source: "Hugging Face", url: "https://huggingface.co/blog/ssh-post-quantum", hot: true },
+    { rank: 2, category: "研究", title: "AI 开始验证式改写自己的运行栈", summary: "Armil 让 DeepSeek V4.1 Flash 在八 GPU 上连续改进自身执行栈，经独立算子验证后迭代 11 个版本，吞吐提升 10.17 倍。", impact: "递归自优化若配套独立数值验证，可把模型能力转成持续基础设施红利，同时避免错误内核污染后续基线。", source: "arXiv", url: "https://arxiv.org/abs/2612.11567", hot: true },
+    { rank: 3, category: "产业", title: "Millennium 扩大部署 ChatGPT 与 Codex", summary: "OpenAI 与投资机构 Millennium 达成多年协议，扩大 ChatGPT 和 Codex 使用范围，并继续由 OpenAI 工程师与其团队协作。", impact: "头部金融机构正从单点试用转向模型、编码智能体与专家服务打包采购，企业 AI 落地更偏长期平台化。", source: "OpenAI", url: "https://openai.com/index/millennium-expands-openai-access", hot: true },
+    { rank: 4, category: "芯片", title: "美国芯片扩产卡在人才与电力", summary: "英伟达供应链圆桌指出，美光计划投入逾 2500 亿美元、建设最多六座内存晶圆厂并创造逾 9 万个岗位，但行业到 2030 年仍可能缺 6.7 万名工人。", impact: "AI 芯片本土化不只是建厂问题，电网建设周期和技能人才缺口可能成为比设备更慢的产能瓶颈。", source: "NVIDIA", url: "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/", hot: true },
+    { rank: 5, category: "研究", title: "电脑智能体学会先判断哪一步更值", summary: "Action Decision Models 用带前瞻的教师比较候选动作，令三项网页基准平均成功率提升逾 5%，OSWorld-Verified 达 60.1%。", impact: "智能体性能可从“生成更多动作”转向学习动作偏好，小型 400 万参数决策头还能以约少 40% 系统 FLOPs 匹配 40 亿参数解码器。", source: "arXiv", url: "https://arxiv.org/abs/2612.11711", hot: true },
+    { rank: 6, category: "研究", title: "循环 Transformer 解码平均快 9.9 倍", summary: "LoopMax 复用目标模型权重和末轮 KV 缓存，在三种循环 Transformer、七项基准上把自回归解码平均加速 9.9 倍。", impact: "针对循环架构设计的草稿与跨深度验证，可缓解小参数模型因重复计算带来的时延劣势。", source: "arXiv", url: "https://arxiv.org/abs/2612.11533" },
+    { rank: 7, category: "研究", title: "网页一改版，智能体记忆约四分之一过期", summary: "WebArena-Drift 发现界面和流程变化后约四分之一旧记忆被判定陈旧；定向重探索的 MemoryRepair 能恢复更多任务收益。", impact: "长期智能体不能只积累记忆，还要持续验证来源和修复失效经验，否则记忆会从资产变成误导。", source: "arXiv", url: "https://arxiv.org/abs/2612.11614" },
+    { rank: 8, category: "工具", title: "Google 与 Kaggle 开办免费评测强化课", summary: "Google 和 Kaggle 开放五天 AI Evaluation Intensive 报名，以动手 codelab 教开发者为智能体建立系统化评测。", impact: "模型进入工作流后，评测正从发布前排行榜转为产品团队需要掌握的持续工程能力。", source: "Google", url: "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/" },
+    { rank: 9, category: "研究", title: "便宜模型组合未必能套利", summary: "“AI 有效市场假说”在商业模型季度快照中观察到较小的组合套利空间，并发现不同模型错误高度集中、专业化有限。", impact: "即使训练数据与架构不同，市场竞争也可能把模型推向相似能力边界，组合系统仍需防范共同失败。", source: "arXiv", url: "https://arxiv.org/abs/2612.11677" },
+    { rank: 10, category: "研究", title: "英伟达集中发布开放科研模型", summary: "英伟达在 NeurIPS 展示一批面向更快智能体、机器人与气候科学的研究成果和开放模型。", impact: "芯片厂商正用开放模型和完整研究栈拉动加速硬件生态，而不再只提供底层算力。", source: "NVIDIA", url: "https://blogs.nvidia.com/blog/neurips-open-models-research/" }
   ]
 };
