@@ -1,29 +1,29 @@
 window.BRIEF = {
-  date: "2026-12-11",
-  vibe: "今日主线是 AI 智能体从堆数量转向可量化的协作、验证与研发闭环，同时开放数据、工程工具和专用算力继续降低落地门槛。",
+  date: "2026-12-12",
+  vibe: "今日主线是智能体协作与可靠性从概念走向量化验证，同时开放数据、超大规模工具链和软硬件协同继续压低 AI 落地成本。",
   metrics: [
     { label: "精选动态", value: "10", detail: "过去 24–48 小时核验" },
-    { label: "研发过关率", value: "3.4%", detail: "Mini-Frontier-Lab 最佳 pass@1" },
-    { label: "数学成绩", value: "21/42", detail: "FM-Pochi-32B 的 IMO 2026 得分" },
-    { label: "审核调用", value: "少 9.5×", detail: "类型化工具计划对比大模型审核" }
+    { label: "协作准确率", value: "95.9%", detail: "事实转发协议在 HiddenBench" },
+    { label: "单次迁移", value: "1,017 TiB", detail: "hf-s3ream 最大实测" },
+    { label: "训练算力", value: "少约 70%", detail: "新 Olmo 对比 Olmo 3 32B" }
   ],
   categories: [
     { label: "研究", value: 4 },
     { label: "工具", value: 2 },
-    { label: "产业", value: 2 },
-    { label: "政策", value: 1 },
+    { label: "产业", value: 1 },
+    { label: "政策", value: 2 },
     { label: "芯片", value: 1 }
   ],
   stories: [
-    { rank: 1, category: "研究", title: "AI 研发智能体离“自我迭代”仍很远", summary: "Mini-Frontier-Lab 用 29 项长程任务复现大模型研发全流程，8 个前沿模型中最佳者达到专家门槛的 pass@1 仅 3.4%。", impact: "真实训练栈与连续交付把自主研发能力拉回可测量尺度，也揭示当前模型距完整递归改进仍有明显差距。", source: "arXiv", url: "https://arxiv.org/abs/2612.17333", hot: true },
-    { rank: 2, category: "研究", title: "全开放 32B 模型达到 IMO 铜牌线", summary: "FM-Pochi-32B 在 IMO 2026 六题评测中获 21/42 分，并开放权重、数据、代码、中间检查点、推理轨迹与评分记录。", impact: "数学推理的高分首次与完整训练链透明度结合，为研究能力如何涌现提供了可复现实验对象。", source: "arXiv", url: "https://arxiv.org/abs/2612.17241", hot: true },
-    { rank: 3, category: "研究", title: "多智能体沟通只有在信息分散时更值钱", summary: "Hugging Face 对照等 token 预算发现，事实转发协议在 HiddenBench 达 95.9%，而同质信息下辩论等方案不及独立投票。", impact: "团队智能体不应默认“多聊就更强”，协作协议要围绕互补信息、成本基线和并行延迟设计。", source: "Hugging Face", url: "https://huggingface.co/blog/training-swarms-part-2", hot: true },
-    { rank: 4, category: "研究", title: "类型化计划让工具智能体少依赖大模型审核", summary: "JEV 架构让 4B 规划器写出带类型与风险标签的中间表示，在 BFCL 上以少 9.5 倍审核调用接近大型审核系统。", impact: "把确定性结构与按需升级结合，可同时降低工具调用的成本、伤害率和审核模型幻觉风险。", source: "arXiv", url: "https://arxiv.org/abs/2612.17231" },
-    { rank: 5, category: "工具", title: "hf-s3ream 把 PB 级 S3 数据流式搬进 Hub", summary: "新工具以自适应并发直接在内存中复制数据，一次实测用 5 小时 40 分迁移 1,017 TiB、1,170 万个文件并完成核验。", impact: "超大训练资产迁移从自建管线变成可观测、可恢复且能预估成本的标准化作业。", source: "Hugging Face", url: "https://huggingface.co/blog/hf-s3ream", hot: true },
-    { rank: 6, category: "产业", title: "英伟达公开 Nemotron 训练数据地图", summary: "Nemotron 3 与 3.5 覆盖的七个模型已有 72 个训练数据集公开，包含预训练语料、SFT 数据与强化学习提示环境。", impact: "开放模型竞争正从只发权重推进到披露数据配方，让复现、审计和二次训练更有抓手。", source: "NVIDIA / Hugging Face", url: "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models", hot: true },
-    { rank: 7, category: "产业", title: "Astra 把汽车设计接入多智能体工程闭环", summary: "OpenAI 与马自达让 Astra 自主改造零件、运行仿真并协同优化整车，模拟中将碰撞吸能近乎翻倍并找到预计减阻 8% 的设计。", impact: "生成式 AI 正跨过概念草图，进入受物理约束、可验证且直接连接工业软件的工程流程。", source: "OpenAI", url: "https://openai.com/index/mazda-openai-automotive-design-astra/" },
-    { rank: 8, category: "政策", title: "欧盟 AI 办公室开放有害操纵评测记录", summary: "欧盟委托研究覆盖 19 个基准与 10 类操纵风险，首批 16 项评测已按统一格式公开运行细节和轨迹。", impact: "监管评测从只公布总分走向可审计、可复现的逐次记录，模型合规比较将更透明。", source: "Hugging Face / EU AI Office", url: "https://huggingface.co/blog/evaleval-eu-ai-office" },
-    { rank: 9, category: "芯片", title: "新 Olmo 用 TPU 把开放训练算力压低约七成", summary: "Ai2 与 Google Cloud 以 3,072 颗 TPU v4 训练 726 亿参数 MoE 模型，初测以约少 70% 算力追平或超过 Olmo 3 32B。", impact: "开放模型配方跨越 PyTorch 与 JAX/TPU 栈，显示软硬件协同能显著降低前沿训练成本。", source: "Hugging Face / Ai2", url: "https://huggingface.co/blog/allenai/google-cloud-neurips" },
-    { rank: 10, category: "工具", title: "TranscribePsy2 把 25 语种识别装进手机", summary: "开源 6.27 亿参数模型覆盖 25 种欧洲语言，在 Open ASR Leaderboard 全部测试集上优于同尺寸 Parakeet，并提供 GGUF 与 GPU 版本。", impact: "高质量多语种语音识别继续向端侧下沉，让离线、隐私敏感和低成本场景更易部署。", source: "Hugging Face / Tether AI", url: "https://huggingface.co/blog/qvac/transcribepsy2" }
+    { rank: 1, category: "政策", title: "Anthropic 上调自动化 AI 研发风险判断", summary: "Anthropic 将自动化 AI 研发的灾难性风险从“低”改为“不确定”，并把最新内部模型的失配风险维持在“低”但较 8 月上升。", impact: "前沿实验室开始把能力加速、模型权重安全与训练节奏直接纳入公开风险治理。", source: "Anthropic", url: "https://www.anthropic.com/news/risk-report-updates", hot: true },
+    { rank: 2, category: "研究", title: "多智能体沟通的价值取决于信息是否互补", summary: "Hugging Face 的等 token 对照显示，事实转发在 HiddenBench 达 95.9%，而同质信息场景的辩论等方案不及独立投票。", impact: "智能体团队应围绕分散信息和并行任务设计协议，而不是默认增加对话就会更强。", source: "Hugging Face", url: "https://huggingface.co/blog/training-swarms-part-2", hot: true },
+    { rank: 3, category: "工具", title: "hf-s3ream 把 PB 级 S3 数据流式搬进 Hub", summary: "开源工具用并行 HF Jobs 直接复制数据，最大实测在不到 6 小时内迁移逾 1,000 TiB、1,170 万个文件。", impact: "超大训练资产迁移获得可估价、可恢复和可观测的标准工具，减少自建中转基础设施。", source: "Hugging Face", url: "https://huggingface.co/blog/hf-s3ream", hot: true },
+    { rank: 4, category: "研究", title: "局部回放可修复长程智能体失败", summary: "新方法让独立智能体在故障起点附近插入一次局部反馈，以离线部分回放改善多轮任务成功率并降低推理成本。", impact: "复杂智能体不必重训或整段重跑，也能用可定位的语言控制修补上下文相关错误。", source: "arXiv", url: "https://arxiv.org/abs/2612.17271" },
+    { rank: 5, category: "政策", title: "权重编辑暴露新的模型供应链风险", summary: "Weight Space Misfolding 梳理事实替换、能力破坏和选择性遗漏等威胁，并在 IWIBench 接口上展示定向干扰虽不稳定但已可实现。", impact: "模型权重一旦可被自动编辑，授权、验收、回滚与部署链审计将成为新的安全边界。", source: "arXiv", url: "https://arxiv.org/abs/2612.17230" },
+    { rank: 6, category: "研究", title: "结构化速度场提升 Flow Matching", summary: "AVF 用显式加法与乘法交互替代直接速度预测，798 组训练中将多种生成分布的场误差降低 21.8%–33.6%。", impact: "可解释的结构约束有望同时改善生成模型的数值积分、图像修复和语音降噪。", source: "arXiv", url: "https://arxiv.org/abs/2612.17207" },
+    { rank: 7, category: "工具", title: "多变量预测获得分层审计框架", summary: "新框架把目标影响、潜层定位与通道耦合拆开评测，潜层定位分数与干预效应相关系数达 0.776。", impact: "预测模型的解释可从单一重要性分数升级为带匹配干预测试的可验证诊断。", source: "arXiv", url: "https://arxiv.org/abs/2612.17169" },
+    { rank: 8, category: "研究", title: "无标签在线校准应对测试时漂移", summary: "IsoCal-TTA 用扰动一致性代理正确性，在 CIFAR-10-C 上把 TENT 的校准误差相对降低 61.8%–66.5%，准确率变化不超过 0.05 个百分点。", impact: "部署模型可在没有实时标签的情况下持续修正置信度，更适合动态环境中的风险控制。", source: "arXiv", url: "https://arxiv.org/abs/2612.17154" },
+    { rank: 9, category: "产业", title: "NVIDIA 公开 Nemotron 训练数据地图", summary: "Nemotron 3 与 3.5 的七个模型已有 72 个训练数据集开放，覆盖预训练、监督微调与强化学习环境。", impact: "开放模型竞争从发布权重推进到披露数据配方，为复现、审计和二次训练提供完整抓手。", source: "NVIDIA / Hugging Face", url: "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models", hot: true },
+    { rank: 10, category: "芯片", title: "新 Olmo 用 TPU 把训练算力压低约七成", summary: "Ai2 与 Google Cloud 用 3,072 颗 TPU v4 训练 726 亿参数 MoE，初测以约少 70% 算力追平或超过 Olmo 3 32B。", impact: "开放训练配方跨越 PyTorch 与 JAX/TPU 栈，显示软硬件协同能显著降低前沿模型成本。", source: "Hugging Face / Ai2", url: "https://huggingface.co/blog/allenai/google-cloud-neurips", hot: true }
   ]
 };
