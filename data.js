@@ -1,29 +1,28 @@
 window.BRIEF = {
-  date: "2026-12-13",
-  vibe: "周末 AI 动态聚焦可验证智能体与开放研究：轻量审计、证据分级和透明训练正在成为可靠落地的共同底座。",
+  date: "2026-12-14",
+  vibe: "今日 AI 前沿转向可审计的智能体系统：外部记忆、状态管理、权限合约与硬件感知推理正在共同补齐可靠落地的短板。",
   metrics: [
-    { label: "精选动态", value: "10", detail: "过去 24–48 小时及最新批次" },
-    { label: "开放模型", value: "32B", detail: "FM-Pochi 全链路公开" },
-    { label: "审阅调用", value: "少 9.5×", detail: "类型化工具计划方案" },
-    { label: "数据迁移", value: "1,017 TiB", detail: "hf-s3ream 最大实测" }
+    { label: "精选动态", value: "10", detail: "过去 24 小时 arXiv 新批次" },
+    { label: "材料筛选", value: "27 / 30", detail: "两轮实验达成全部目标所需评估" },
+    { label: "界面修订", value: "仅 1–3%", detail: "现有 GenUI 方法最终阶段通过率" },
+    { label: "推理提速", value: "+24.4%", detail: "树式投机解码最高吞吐增益" }
   ],
   categories: [
-    { label: "研究", value: 4 },
-    { label: "工具", value: 3 },
-    { label: "产业", value: 1 },
-    { label: "政策", value: 1 },
-    { label: "芯片", value: 1 }
+    { label: "研究", value: 5 },
+    { label: "工具", value: 2 },
+    { label: "政策", value: 2 },
+    { label: "产业", value: 1 }
   ],
   stories: [
-    { rank: 1, category: "研究", title: "开放小模型学会识别“部分证据”", summary: "Partial Credit 将引文核验拆成支持、部分支持和不支持三类，7 个开放模型投票在 WiCE 测试上取得 0.749 macro-F1。", impact: "搜索与研究智能体可减少把残缺出处误判为完整证据的“虚假保证”。", source: "Hugging Face Community", url: "https://huggingface.co/blog/Rockerleo/partial-credit", hot: true },
-    { rank: 2, category: "研究", title: "1,024 个数字神经元变成教学实验场", summary: "CellOS Brain Challenge 用九条赛道比较复习、奖励与规则反转策略，公开复现实验显示一次重试会因任务不同而增益或减益。", impact: "统一电路与预算让持续学习、遗忘和反馈噪声的教学策略获得可复现对照。", source: "Hugging Face Community", url: "https://huggingface.co/blog/FINAL-Bench/the-brain-teaching-challenge-how-would-you-teach-1", hot: true },
-    { rank: 3, category: "研究", title: "多智能体沟通只在信息互补时更值钱", summary: "等 token 对照显示，事实转发在 HiddenBench 达 95.9%，同质信息场景中的额外辩论反而不及独立投票。", impact: "智能体团队应按信息分散程度选择通信协议，而非默认增加对话轮次。", source: "Hugging Face", url: "https://huggingface.co/blog/training-swarms-part-2", hot: true },
-    { rank: 4, category: "工具", title: "类型化计划把工具调用审阅压低 9.5 倍", summary: "新架构让 4B 规划器输出带类型和风险标记的中间表示，仅在轻量验证器报警时调用 27B 审阅器。", impact: "确定性结构与选择性复核有望同时降低智能体成本、误批和危险调用。", source: "arXiv", url: "https://arxiv.org/abs/2612.17231", hot: true },
-    { rank: 5, category: "工具", title: "hf-s3ream 把 PB 级 S3 数据流进 Hub", summary: "开源工具用并行 HF Jobs 直接复制数据，最大实测在不到 6 小时内迁移逾 1,000 TiB、1,170 万个文件。", impact: "超大训练资产迁移获得可估价、可恢复和可观测的标准工具。", source: "Hugging Face", url: "https://huggingface.co/blog/hf-s3ream", hot: true },
-    { rank: 6, category: "研究", title: "全开放 32B 模型达到 IMO 奖牌线", summary: "FM-Pochi-32B 公开权重、数据、代码和中间检查点，经专家评审在 IMO 2026 六题中获 21/42 分，超过铜牌线。", impact: "数学推理能力的形成首次获得从训练到评分均可追溯的高水平研究样本。", source: "arXiv", url: "https://arxiv.org/abs/2612.17241", hot: true },
-    { rank: 7, category: "工具", title: "局部回放修补长程智能体失败", summary: "新方法在故障起点附近插入一次局部反馈，通过离线部分回放改善多轮任务成功率并降低推理成本。", impact: "复杂智能体不必重训或整段重跑，也能针对上下文相关错误做定点修复。", source: "arXiv", url: "https://arxiv.org/abs/2612.17271" },
-    { rank: 8, category: "政策", title: "权重编辑成为模型供应链新风险", summary: "Weight Space Misfolding 梳理事实替换、能力破坏和选择性遗漏，并展示针对权重的定向干扰已具可行性。", impact: "模型授权、验收、回滚与部署链审计需要覆盖权重被自动改写的威胁。", source: "arXiv", url: "https://arxiv.org/abs/2612.17230" },
-    { rank: 9, category: "产业", title: "Nemotron 训练数据地图继续开放", summary: "Nemotron 3 与 3.5 的七个模型已有 72 个训练数据集公开，覆盖预训练、监督微调与强化学习环境。", impact: "开放模型竞争从权重发布推进到数据配方披露，复现与审计门槛进一步降低。", source: "NVIDIA / Hugging Face", url: "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models" },
-    { rank: 10, category: "芯片", title: "新 Olmo 用 TPU 将训练算力压低约七成", summary: "Ai2 与 Google Cloud 用 3,072 颗 TPU v4 训练 726 亿参数 MoE，初测以约少 70% 算力追平或超过 Olmo 3 32B。", impact: "开放训练配方跨越 PyTorch 与 JAX/TPU 栈，凸显软硬件协同的成本优势。", source: "Hugging Face / Ai2", url: "https://huggingface.co/blog/allenai/google-cloud-neurips", hot: true }
+    { rank: 1, category: "研究", title: "智能体用 27 次模拟找齐四档高导热聚合物", summary: "PolyCoSci 让智能体按轮次读取分子动力学结果并重设材料家族，两次实验分别用 27 和 30 次评估越过全部四个目标。", impact: "可追溯的搜索理由把领域直觉变成可审计流程，有望压缩高成本材料筛选。", source: "arXiv", url: "https://arxiv.org/abs/2612.19022", hot: true },
+    { rank: 2, category: "研究", title: "知识超图让模型记忆自己进化", summary: "HarnessKG 用验证集选择外部记忆的结构与内容，在医疗、化学和法律基准上优于所比较的检索方案，并可迁移到另一冻结模型。", impact: "智能体经验可被检查、优化和跨模型复用，不必全部固化进参数。", source: "arXiv", url: "https://arxiv.org/abs/2612.19018", hot: true },
+    { rank: 3, category: "工具", title: "生成式界面一遇需求反转就失灵", summary: "ReGenUI-Bench 的 2,900 次交互显示，现有方法初始页面通过率为 65–93%，最终修订阶段却仅剩 1–3%。", impact: "持久状态与主动追问隐藏约束，应成为生成式界面代理的基础设施。", source: "arXiv", url: "https://arxiv.org/abs/2612.18589", hot: true },
+    { rank: 4, category: "政策", title: "可验证合约把智能体权限关进确定性外壳", summary: "TAME 由独立监控器裁决每个外部动作，在 GovBench 中拦下 31 次攻击，同时误阻 22 个合法任务中的 2 个。", impact: "权限治理可从依赖模型自律，转向可审计、可证明且模型无关的执行边界。", source: "arXiv", url: "https://arxiv.org/abs/2612.18321", hot: true },
+    { rank: 5, category: "政策", title: "企业事件响应智能体只有 2/429 全面过关", summary: "ITDRBench 在 11 个模拟身份攻击中同时检查数据外流与服务健康，429 次尝试仅有 2 次满足全部评分条件。", impact: "安全代理不能只看提交瞬间，持续业务可用性与后续外流都需纳入验收。", source: "arXiv", url: "https://arxiv.org/abs/2612.18871", hot: true },
+    { rank: 6, category: "研究", title: "开放式数学探索有用，但收益并不稳定", summary: "Mathematica Incognita 用陌生等式理论评估未来解题效用和想法多样性，发现不同模型共享少量核心思路，另有长尾有效想法。", impact: "数学智能评估正从答对题目扩展到提出研究方向和构建理论。", source: "arXiv", url: "https://arxiv.org/abs/2612.19017" },
+    { rank: 7, category: "研究", title: "定点剪神经元可缩小风险模型群体差距", summary: "在差距显著高于噪声的三项任务上，定点剪枝将均等机会差异降低 31–47%，AUROC 仅下降 0.003–0.009。", impact: "无需重训的公平性修补具备可行性，但仍要同步检查校准和各群体错误率。", source: "arXiv", url: "https://arxiv.org/abs/2612.18958" },
+    { rank: 8, category: "工具", title: "硬件感知的草稿树把解码吞吐再推高 24%", summary: "新方法按设备实测延迟选择投机解码树，相比原生 EAGLE-3 平均提速 9.2%、最高 24.4%，单一拓扑保留 91.7% 的理论价值。", impact: "推理优化开始联合考虑候选命中率与真实设备循环耗时，而非只追求接受 token 数。", source: "arXiv", url: "https://arxiv.org/abs/2612.18604", hot: true },
+    { rank: 9, category: "产业", title: "共享高端模型预算也要兼顾用户机会", summary: "PBShareRouter 用全局预算与用户机会缺口双重控制分配高端模型，在六组数据与预测器设置中取得最高平均质量和尾部机会覆盖。", impact: "企业多租户路由可在成本约束下避免优质模型长期偏向少数用户。", source: "arXiv", url: "https://arxiv.org/abs/2612.18560" },
+    { rank: 10, category: "研究", title: "自我改进能追平强模型，但跨环境会衰减", summary: "RSI-Compass 比较六套前沿研究系统和三种自进化范式，外循环改进可让中档代理追平强系统，激进更新却会产生负迁移。", impact: "递归自我改进需要防泄漏、跨环境和可累积评测，单任务涨分不足以证明能力进化。", source: "arXiv", url: "https://arxiv.org/abs/2612.18769", hot: true }
   ]
 };
