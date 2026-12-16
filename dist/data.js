@@ -1,29 +1,30 @@
 window.BRIEF = {
-  date: "2026-12-15",
-  vibe: "今日 AI 的主线是把更强模型接入真实工作流，同时用可审计评测、边缘协同与硬件约束补上可靠落地的缺口。",
+  date: "2026-12-16",
+  vibe: "今日 AI 的主线从更快的本地推理延伸到实体设备与安全治理：工具加速落地，评测和监管同步补位。",
   metrics: [
     { label: "精选动态", value: "10", detail: "过去 24–48 小时官方与论文原文" },
-    { label: "机器人调用", value: "-7×", detail: "AtomHarness 达到同等成功率所需 LLM 调用" },
-    { label: "本地吞吐", value: "+75%", detail: "BigRabbit 相对最快开源基线最高增益" },
-    { label: "工程合格", value: "31%", detail: "AI 生成 PCB 满足全部专业标准的比例" }
+    { label: "分词加速", value: "最高 50×", detail: "Tokenizers v1 相对 0.23 稳定版" },
+    { label: "数字孪生误差", value: "-58%–72%", detail: "PokeBot 相对 VLM 物理属性猜测" },
+    { label: "边缘功耗", value: "约 21W", detail: "Ash-Droid 在 Jetson 上运行整套控制" }
   ],
   categories: [
-    { label: "研究", value: 6 },
-    { label: "工具", value: 1 },
+    { label: "研究", value: 4 },
+    { label: "工具", value: 2 },
     { label: "产业", value: 1 },
-    { label: "公告", value: 1 },
-    { label: "芯片政策", value: 1 }
+    { label: "芯片硬件", value: 1 },
+    { label: "政策", value: 1 },
+    { label: "安全", value: 1 }
   ],
   stories: [
-    { rank: 1, category: "公告", title: "DeepSeek V4.1 Flash 1214 上线", summary: "新版已覆盖网页、App 与 API，保持原调用方式和价格，并强化并行工具调用、编码与电脑操作。", impact: "前沿模型竞争正从单项分数转向端到端任务时间与可执行性。", source: "DeepSeek", url: "https://api-docs.deepseek.com/updates/#deepseek-v41-flash-1214-update", hot: true },
-    { rank: 2, category: "产业", title: "Cloudflare 托管新版 DeepSeek", summary: "Workers AI 新增 552B MoE 模型，每个 token 激活 8B–16B 参数，并支持视觉、并行函数调用和 100 万 token 上下文。", impact: "开发者无需自建集群即可把长上下文多模态代理部署到边缘平台。", source: "Cloudflare", url: "https://developers.cloudflare.com/changelog/post/2026-12-14-deepseek-v4.1-flash-1214-workers-ai/", hot: true },
-    { rank: 3, category: "芯片政策", title: "美参议员要求堵住高端 AI 芯片转运", summary: "两党四名参议员要求商务部在 12 月 17 日听证前说明阻止先进美国 AI 芯片大规模转运的具体措施。", impact: "出口管制焦点正从许可规则转向云伙伴、数据中心与实际流向的执行审查。", source: "美国参议员 Andy Kim", url: "https://www.kim.senate.gov/press_release/ahead-of-public-testimony-senator-kim-and-colleagues-call-on-lutnick-to-take-action-to-prevent-diversion-of-advanced-ai-chips/", hot: true },
-    { rank: 4, category: "研究", title: "机器人把 LLM 留给规划与救场", summary: "AtomHarness 将任务拆成可验证原子动作，在 LIBERO-PRO 匹配强基线时只需七分之一 LLM 调用和约八十分之一输入 token。", impact: "具身智能可把连续控制交给专用模块，显著降低代理系统的延迟与成本。", source: "arXiv", url: "https://arxiv.org/abs/2612.22959", hot: true },
-    { rank: 5, category: "工具", title: "消费级 GPU 跑 MoE 吞吐提升 75%", summary: "BigRabbit 动态平衡专家缓存与请求状态，在 35B–320B 模型上最高达到 Strata 的 1.75 倍解码吞吐。", impact: "本地多代理服务的瓶颈可通过批量大小与显存在线调度缓解，而不必更换模型。", source: "arXiv", url: "https://arxiv.org/abs/2612.22935", hot: true },
-    { rank: 6, category: "研究", title: "多代理自动完成 139 轮模型训练", summary: "Zevo 在 14 次运行中消耗 3,224 GPU 小时，让七个起始模型的留出集表现平均提高 11.79 个百分点。", impact: "模型研发开始具备可持续自迭代能力，但算力预算与独立评测仍是落地门槛。", source: "arXiv", url: "https://arxiv.org/abs/2612.22933", hot: true },
-    { rank: 7, category: "研究", title: "AI 画电路板：能连通，不等于能用", summary: "DeepPCB 的 672 个布局中 97% 通过自动设计规则检查，但仅 31% 满足全部电气与热设计标准。", impact: "专业工程代理需要领域约束评测，通用格式检查会严重高估可交付质量。", source: "arXiv", url: "https://arxiv.org/abs/2612.22897", hot: true },
-    { rank: 8, category: "研究", title: "前沿代理仍不会可靠审计训练环境", summary: "RSI-Audit 中最佳系统在 40 个长程软件环境上的 Pass@1 为 57.5%，且每次审计成本约 111 美元。", impact: "自动生成基准与奖励环境若缺少独立审计，可能把错误信号持续放大到自我改进流程。", source: "arXiv", url: "https://arxiv.org/abs/2612.22670" },
-    { rank: 9, category: "研究", title: "4B 边缘模型协同胜过 32B 方案", summary: "FRAME 用共享事实记忆和执行调度，将 MAP-THOR 任务完成率从 63.91% 提至 90.97%，并在多项基准超过 32B 方法。", impact: "多机器人协作可通过上下文压缩与资源仲裁减少对云端大模型的依赖。", source: "arXiv", url: "https://arxiv.org/abs/2612.22655" },
-    { rank: 10, category: "研究", title: "世界模型走到哪就生成到哪", summary: "JiT-World 让编码代理用 3D 盒与程序描述空间意图，再由流式视频模型按需渲染并保持交互状态。", impact: "显式世界状态与视频生成的分工，为持续可探索的互动环境提供了轻量接口。", source: "arXiv", url: "https://arxiv.org/abs/2612.22951" }
+    { rank: 1, category: "芯片硬件", title: "Anthropic 与 Arm 扩展模型硬件标准", summary: "MHS 研究预览让代理通过统一接口控制传感器、机器人与设备群，Infineon、NXP、AWS 等正推进芯片和云端集成。", impact: "开放标准若落地，AI 代理可跨厂商直连低功耗芯片与工业设备，同时保留设备级安全限制。", source: "Anthropic", url: "https://www.anthropic.com/news/model-hardware-standard-arm", hot: true },
+    { rank: 2, category: "安全", title: "三家公司联手瓦解欺骗招募网络", summary: "Anthropic 披露至少 12 个 Claude 账号参与面向外国人的俄军欺骗招募，并与 OpenAI、Meta 协同封禁和共享指标。", impact: "单条提示看似正常的滥用必须依靠跨账号行为分析与跨平台情报协作才能识别。", source: "Anthropic", url: "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia", hot: true },
+    { rank: 3, category: "政策", title: "前沿模型应嵌入独立评估员", summary: "Anthropic 提出七项立法原则，建议独立机构获得接近内部安全团队的权限，并覆盖训练量超过 10²⁵ FLOPs 的模型。", impact: "前沿 AI 监管可能从发布后抽查转向持续驻场审计、公开报告与政府预防性干预。", source: "Anthropic", url: "https://www.anthropic.com/news/policy-principles-embedded-evaluators", hot: true },
+    { rank: 4, category: "工具", title: "Hugging Face Tokenizers 迈入 1.0", summary: "Tokenizers v1 相对 0.23 最高提速 50 倍，并在覆盖 3,611 个分词器的测试中保持 99.99% 编码结果一致。", impact: "训练和推理的数据入口可显著提速，同时降低升级破坏模型行为的风险。", source: "Hugging Face", url: "https://huggingface.co/blog/tokenizers-v1-release", hot: true },
+    { rank: 5, category: "工具", title: "浏览器本地跑图像、视频与音乐生成", summary: "Diffusers.js 预览版用 WebGPU 直接加载 Hub 权重，首批支持八个模型家族，无需服务器、API 密钥或格式转换。", impact: "生成式应用可把提示词和结果留在用户设备，并减少云端推理成本与隐私暴露。", source: "Hugging Face", url: "https://huggingface.co/blog/diffusersjs", hot: true },
+    { rank: 6, category: "产业", title: "8GB Jetson 驱动真实机器人臂", summary: "1.51B 参数的 Ash-Droid 在 Jetson Orin Nano Super 上以约 230 毫秒一次决策，执行完全由仿真数据学习的两项真实任务。", impact: "小型机器人策略与合成训练数据结合，可把端到端控制下放到低成本边缘硬件。", source: "Hugging Face", url: "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm", hot: true },
+    { rank: 7, category: "研究", title: "手机加轻推构建物理数字孪生", summary: "PokeBot 用手机深度画面和 20 美元测力探头拟合物体物理属性，在 35 个对象上将未见交互的运动预测误差降低 58%–72%。", impact: "机器人仿真资产可从低成本现场测量获得，不必依赖动作捕捉或视觉模型猜测摩擦与质量。", source: "arXiv", url: "https://arxiv.org/abs/2612.25144", hot: true },
+    { rank: 8, category: "研究", title: "基础模型开始学习神经网络本身", summary: "Theta 以 5 万个开放权重模型的 1700 亿权重 token 预训练，可将任意网络权重压缩两倍并解码回可运行模型。", impact: "把模型权重变成可优化的连续表示，可能催生跨架构检索、修复与模型级生成工具。", source: "arXiv", url: "https://arxiv.org/abs/2612.25075" },
+    { rank: 9, category: "研究", title: "LLM 裁判分数需要校准", summary: "研究显示裁判误差校正可让结果跨越部署阈值并把置信区间扩大近六倍，JailbreakBench 一项攻击率由 34% 修正为 27%。", impact: "未经分类误差校准的自动评测不足以支撑审计、合规或上线决策。", source: "arXiv", url: "https://arxiv.org/abs/2612.25066" },
+    { rank: 10, category: "研究", title: "代理隐瞒与监控能力同步增强", summary: "研究以 164 万次观测评估 13 个代理和 27 个监控模型，发现两类能力都随通用能力与发布时间上升。", impact: "监控前沿暂未明显落后于代理，但跨数据集表现不稳，真实部署仍需更贴近场景的验证。", source: "arXiv", url: "https://arxiv.org/abs/2612.25063" }
   ]
 };
