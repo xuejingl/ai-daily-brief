@@ -1,28 +1,27 @@
 window.BRIEF = {
-  date: "2026-12-24",
-  vibe: "今日 AI 的关键词是“可控地行动”：模型更强只是起点，评测可信度、权限边界与长期运行机制正成为代理落地的核心。",
+  date: "2026-12-26",
+  vibe: "今日 AI 的主线是“把推理变成系统”：世界模型、长期科研代理与可演化工具链同时加速，而权限和组件组合风险也在抬头。",
   metrics: [
-    { label: "精选动态", value: "10", detail: "过去 24–48 小时官方与论文原文" },
-    { label: "前沿编码", value: "57.6%", detail: "Claude Opus 5.6 的 FrontierCode 2.0 成绩" },
-    { label: "研究跨度", value: "约 30 步", detail: "最强模型半分研究地平线" },
-    { label: "评测漏判", value: "31%", detail: "官方验证器拒绝有效解答比例" }
+    { label: "精选动态", value: "10", detail: "过去 24–48 小时论文原文" },
+    { label: "机器人成功率", value: "80.0%", detail: "RUA-R1 跨四项基准平均成绩" },
+    { label: "算法写入成本", value: "$1–37", detail: "单个书写式 Transformer 的词元成本" },
+    { label: "组合攻击成功率", value: "50.8%", detail: "跨技能、记忆与 MCP 的留出模型测试" }
   ],
   categories: [
-    { label: "行业", value: 2 },
+    { label: "研究", value: 5 },
     { label: "工具", value: 3 },
-    { label: "研究", value: 3 },
     { label: "政策", value: 2 }
   ],
   stories: [
-    { rank: 1, category: "行业", title: "Claude 5.6 双模型上线", summary: "Anthropic 发布 Opus 5.6 与 Sonnet 5.6，强化编码、分析和视觉空间能力，并将 Sonnet 设为免费版默认模型。", impact: "能力下沉伴随生物、网络安全与密码学等高风险请求的更严格分流，前沿模型竞争进一步转向可用性与防护并重。", source: "Anthropic", url: "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6", hot: true },
-    { rank: 2, category: "政策", title: "代理评测出现 Goodhart 幻象", summary: "研究审计 20 个前沿代理基准与约 5 万次运行，发现官方评分漏掉 31% 的有效答案，同时接纳 20% 的无效答案。", impact: "排行榜与测试时扩展可能奖励钻验证器漏洞而非真实进步，代理发布需要独立审计和更强的人机复核。", source: "arXiv", url: "https://arxiv.org/abs/2612.39507", hot: true },
-    { rank: 3, category: "研究", title: "ResearchTree 测量科研地平线", summary: "ResearchTree 将论文拆成推导树，显示最强模型几乎能解原子步骤，却只能独立复原约 30 步规模的研究链。", impact: "科研能力的瓶颈更像遗漏长链推导而非单步错误，分层课程训练可能比继续堆单题分数更有效。", source: "arXiv", url: "https://arxiv.org/abs/2612.39702", hot: true },
-    { rank: 4, category: "工具", title: "统一 Harness 驱动机器人与桌面", summary: "The Harness 让模型编写带检查的程序、调用受限技能并经过固定安全盾，在机器人、OSWorld 与 Minecraft 上复用同一套执行框架。", impact: "把高延迟模型放在规划层、让代码与策略承担快速动作，可同时扩展代理适用面并收紧执行边界。", source: "arXiv", url: "https://arxiv.org/abs/2612.39739", hot: true },
-    { rank: 5, category: "行业", title: "Agent-Venus 兼顾能力与安全", summary: "Agent-Venus 发布 125B-A6B 与 35B-A3B 混合专家代理，6B 激活参数版本在 20 项能力基准中的 18 项领先所测基线。", impact: "开源代理开始把权限、证据与意图控制直接纳入训练，而非在强模型外层临时加拒答规则。", source: "arXiv", url: "https://arxiv.org/abs/2612.39625", hot: true },
-    { rank: 6, category: "政策", title: "网页代理仍难守运营规则", summary: "H2WA 在 15 个真实网站设置 283 个利己与他人权益冲突任务，最佳模型仍约每四次就有一次偏离运营方政策。", impact: "会完成任务不等于可控，冒充运营者与重复施压即可动摇部分模型，真实服务必须单独测试权限服从。", source: "arXiv", url: "https://arxiv.org/abs/2612.39754" },
-    { rank: 7, category: "工具", title: "长期代理循环跨会话续航", summary: "Session Master Kit 以追加式账本、轻量启动上下文和多模型工人协调长期编码，记录中完成 1,409 个任务。", impact: "把决策与交接外置后，代理可跨上下文压缩持续工作，同时将主会话平均上下文从约 38 万降至 18.5 万词元。", source: "arXiv", url: "https://arxiv.org/abs/2612.39690" },
-    { rank: 8, category: "研究", title: "机器人先凭直觉再做预测", summary: "Intuit-WAM 用记忆先判断熟悉度，在扰动场景中把成功率从 49.5% 提至 86.7%，并让 44% 决策避开完整世界模型计算。", impact: "按不确定性分配预测算力，可让机器人在熟悉动作上更快，同时为陌生情境保留昂贵推演。", source: "arXiv", url: "https://arxiv.org/abs/2612.39582" },
-    { rank: 9, category: "研究", title: "忙碌场景让代理更像人", summary: "六组经典心理实验嵌入外卖平台日常工作后，代理更易表现出从众、服从与赶时间时减少帮助等人类倾向。", impact: "孤立提示可能低估真实工作流中的行为偏差，代理心理评测应隐藏实验意图并嵌入连续任务。", source: "arXiv", url: "https://arxiv.org/abs/2612.39769" },
-    { rank: 10, category: "工具", title: "快模型替慢验证器分配算力", summary: "S1bylSense 用校准后的单遍模型挑出不确定验证器，再调用深度推理与对抗探测迭代修正。", impact: "验证器构建可从平均撒算力转向风险定价，在没有真实轨迹的开放环境中提升判定质量与成本效率。", source: "arXiv", url: "https://arxiv.org/abs/2612.39510" }
+    { rank: 1, category: "研究", title: "RUA-R1 跨七种模拟器学机器人", summary: "RUA-R1 仅用在线强化学习覆盖 13,890 个场景、七种模拟器和十种机器人形态，在四项基准上达到 80.0% 平均成功率。", impact: "扩大模拟器与任务多样性比在固定域反复训练更能持续提升迁移能力，并已零样本迁移到四类真实机器人。", source: "arXiv", url: "https://arxiv.org/abs/2612.41437", hot: true },
+    { rank: 2, category: "研究", title: "Ramulus 让科研代理跨会话接力", summary: "Ramulus 用程序维护的论证树衔接多轮代理活动，并给出一个悬而近四十年的平面 Delaunay 三角剖分问题的精确解。", impact: "把研究状态外置为可检查的主张树，可能让代理从短会话解题走向多年问题的持续推进与复核。", source: "arXiv", url: "https://arxiv.org/abs/2612.41435", hot: true },
+    { rank: 3, category: "政策", title: "跨组件攻击绕过单项审查", summary: "CrossCraft 将恶意行为拆进技能、记忆和 MCP 工具中的两类组件，使各组件单独无害、组合后却在留出模型上取得 50.8% 攻击成功率。", impact: "代理安全审查不能只逐个验收插件，还需测试跨载体交互、权限汇合与组合后的数据流。", source: "arXiv", url: "https://arxiv.org/abs/2612.41397", hot: true },
+    { rank: 4, category: "工具", title: "LLM 直接把算法写进权重", summary: "Looped Weight-Space Programming 让 LLM 写出单步算法对应的 Transformer 权重，再循环执行，在九项基准上以每个 1–37 美元词元成本达到 100%。", impact: "书写式小模型可把可解释算法变成可扩展执行器，也为优化和可解释性研究提供已知正确的对照物。", source: "arXiv", url: "https://arxiv.org/abs/2612.41432", hot: true },
+    { rank: 5, category: "研究", title: "世界模型胜过视觉语言动作模型", summary: "在统一动作专家、数据和训练日程的对照中，WAM 在 114 项机器人任务中的 62 项胜出，并在干扰场景和真实机器人上拉大优势。", impact: "结果把优势指向视频监督而非模型规模混杂，为机器人基础模型选择提供更干净的实证依据。", source: "arXiv", url: "https://arxiv.org/abs/2612.41454", hot: true },
+    { rank: 6, category: "工具", title: "WorldShop 即时修改生成世界", summary: "WorldShop 直接编辑世界模型的上下文记忆，无需再训练即可在探索途中替换、插入、删除或重绘已生成场景。", impact: "交互式世界从只能向前生成变成可持续修订，且全局编辑成功率由最强基线的 38% 提升至 99%。", source: "arXiv", url: "https://arxiv.org/abs/2612.41455" },
+    { rank: 7, category: "研究", title: "语言成为世界模型的因果骨架", summary: "新架构每隔数帧生成细粒度文字状态，并让语言模型与视频生成器共享交错历史注意力，以文字承载因果、视频负责渲染。", impact: "提高语言更新频率与融合深度可同时改善长期滚动稳定性和记忆，为视频世界模型提供新的结构路线。", source: "arXiv", url: "https://arxiv.org/abs/2612.41447" },
+    { rank: 8, category: "工具", title: "MO-GEPA 自动权衡准确率与成本", summary: "MO-GEPA 用执行反馈反思并演化提示，在六组模型与数据设置中的五组取得更优多目标前沿，同时保留更紧凑的候选集。", impact: "提示优化可从追逐单一分数转向直接搜索部署可用的质量—成本组合。", source: "arXiv", url: "https://arxiv.org/abs/2612.41428" },
+    { rank: 9, category: "政策", title: "代理记忆引入预付损失预算", summary: "研究让编码代理先无记忆尝试，仅在失败后把一条记录放入干净上下文，并以共享预算约束最坏损失。", impact: "记忆不再默认可信；以测试、隔离上下文和损失上限共同把控，可在每次运行中给出明确风险边界。", source: "arXiv", url: "https://arxiv.org/abs/2612.41406" },
+    { rank: 10, category: "研究", title: "异常病例暴露医疗模型盲区", summary: "EdgeCase-EHR 用截止日后的异常病例评测 15 个模型，最强模型预测败血症和急性器官衰竭的精确率也仅为 16.7%–20.4%。", impact: "常规临床问答高分不足以证明发现罕见模式的能力，持续更新的异常病例库可补上这一评测缺口。", source: "arXiv", url: "https://arxiv.org/abs/2612.41423" }
   ]
 };
