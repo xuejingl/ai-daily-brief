@@ -1,28 +1,28 @@
 window.BRIEF = {
-  date: "2026-12-29",
-  vibe: "今天的研究热点从“更大模型”转向更会自我改进、更可控的代理：证据边界、推理不确定性与部署成本同时成为性能的一部分。",
+  date: "2026-12-30",
+  vibe: "今天的 AI 进展集中在可控的自主性：代理开始触碰物理世界、共享记忆与多智能体协作，但成本、证据和安全边界仍决定能否落地。",
   metrics: [
-    { label: "精选动态", value: "10", detail: "过去 24–48 小时的 arXiv 原始论文" },
-    { label: "代理安全", value: "0/144", detail: "AgentBounds 实验中的未授权退款执行" },
-    { label: "视觉问答提升", value: "+21.2pt", detail: "PROVE 相对最佳免训练组合方法" },
-    { label: "适配准确率", value: "88.76%", detail: "LexA 在扩展词汇库后的 QA 结果" }
+    { label: "精选动态", value: "10", detail: "过去 24–48 小时的原始论文" },
+    { label: "物理视频", value: "9", detail: "PixelWorld 覆盖的基准数量" },
+    { label: "机器人成功率", value: "90.0%", detail: "RoboX 在四个模拟器上的零样本结果" },
+    { label: "安全缺口", value: "60.8%", detail: "SESA 测试中出现言行不一致的确定性评估" }
   ],
   categories: [
-    { label: "研究", value: 4 },
-    { label: "工具", value: 3 },
-    { label: "政策", value: 2 },
-    { label: "行业", value: 1 }
+    { label: "研究", value: 6 },
+    { label: "工具", value: 2 },
+    { label: "政策", value: 1 },
+    { label: "芯片", value: 1 }
   ],
   stories: [
-    { rank: 1, category: "工具", title: "Reelvolve 让代码视频代理递归进化", summary: "Reelvolve 让代理通过可控实验共同改写场景代码、工具和工作流，并用 CVRSI-Bench 评估递归自我改进。", impact: "视频代理开始积累可复用的制作策略，而不是每次从零编排；论文报告整体分数最高提升 7.1%。", source: "arXiv", url: "https://arxiv.org/abs/2612.45391v1", hot: true },
-    { rank: 2, category: "工具", title: "LexA 把适配容量搬到 CPU", summary: "LexA 用 CPU 常驻的词汇嵌入库配合小型 GPU 模块扩展 PEFT，在 GPU 参数固定时把合成 QA 准确率从 26.65% 提到 88.76%。", impact: "模型定制不必线性吞噬 GPU 显存，低成本硬件也能承载更大的领域适配容量。", source: "arXiv", url: "https://arxiv.org/abs/2612.45385v1", hot: true },
-    { rank: 3, category: "行业", title: "自适应级联平衡自主性与质量", summary: "该方法让大小模型组成在线级联，路由器按上下文决定是否调用教师，并持续蒸馏到学生模型。", impact: "服务可以把隐私、本地自主运行与答案质量放到同一条 Pareto 曲线上优化，且不要求教师暴露 logits。", source: "arXiv", url: "https://arxiv.org/abs/2612.45373v1", hot: true },
-    { rank: 4, category: "研究", title: "RISTO 改善订单簿建模校准", summary: "RISTO 用结构化分词表示订单簿，配合日内循环状态，在多个资产与预测跨度上比原始订单簿输入更具判别力且更易校准。", impact: "金融时序模型的收益不只来自更复杂的测试时训练，紧凑状态与合适表示可能更快更稳。", source: "arXiv", url: "https://arxiv.org/abs/2612.45357v1" },
-    { rank: 5, category: "研究", title: "小模型学会显式中文构词语法", summary: "SWWC-BNF 用 29 个运算符显式编码汉语词内结构；Gemma 4 E4B 经 LoRA 微调后，未见词的记法准确率升至 64%–67%。", impact: "把中文形态结构变成可计算中间表示，有望提升可解释语言学习，但语义运算符选择仍不稳。", source: "arXiv", url: "https://arxiv.org/abs/2612.45349v1" },
-    { rank: 6, category: "工具", title: "Constant Share 约束自我改进预算", summary: "论文证明在共享调用预算下，持续优化到最后可能不如不优化，并提出固定拿出 4% 调用做改写的停止规则。", impact: "代理优化需要显式的预算纪律；简单、可迁移的配额规则可能比依赖停滞信号更可靠。", source: "arXiv", url: "https://arxiv.org/abs/2612.45343v1" },
-    { rank: 7, category: "研究", title: "PROVE 保留视觉证据的不确定性", summary: "PROVE 将视觉感知转成校准概率事实，用概率逻辑自适应收集证据，在五个组合式视觉问答基准上最高提升 21.2 个百分点。", impact: "视觉问答不必在每一步过早二值化；显式处理边界证据能把感知不确定性传递到最终答案。", source: "arXiv", url: "https://arxiv.org/abs/2612.45335v1" },
-    { rank: 8, category: "政策", title: "AgentBounds 防止代理越权执行", summary: "AgentBounds 不让代理自行挑选授权证据，而是独立获取证据并结合任务约束；退款实验将未授权执行从 9/144 降到 0/144。", impact: "运行时护栏的关键不只是规则正确，还包括监控器能否看到完整且非代理挑选的授权证据。", source: "arXiv", url: "https://arxiv.org/abs/2612.45306v1", hot: true },
-    { rank: 9, category: "研究", title: "Q-PAIR 用问题驱动关系证据收集", summary: "Q-PAIR 把问题当作对符号世界模型的预测目标，主动获取并整合完成推理所需的关系证据。", impact: "世界模型代理可以从被动读取上下文转向主动决定下一条最有价值的证据，减少无关检索。", source: "arXiv", url: "https://arxiv.org/abs/2612.45303v1" },
-    { rank: 10, category: "政策", title: "自治代理的隐性错误带来成本", summary: "该研究分析代理在隐藏错误下扩大自主权的代价，强调错误发现、监督强度与行动范围之间的权衡。", impact: "部署代理时，节省人工确认不等于降低总成本；评估应把隐性错误的后续代价纳入自治度决策。", source: "arXiv", url: "https://arxiv.org/abs/2612.45280v1" }
+    { rank: 1, category: "研究", title: "PixelWorld 用代码直接生成物理视频", summary: "PixelWorld 让大模型编写并执行 Python，直接计算场景动力学和 RGB 帧，不依赖物理引擎、3D 渲染器或扩散模型。", impact: "像素编程把物理一致性建模变成可执行代码问题，论文称其在 9 个基准上超过对比视频生成方法且成本更低。", source: "arXiv", url: "https://arxiv.org/abs/2612.47147", hot: true },
+    { rank: 2, category: "政策", title: "代理记忆会携带风险残留", summary: "MemResidue Test 追踪代理把首个任务中的风险信息写入持久记忆后，如何影响后续任务的回答与执行。", impact: "安全评估不能只看当前输出，还要检查记忆谱系和跨任务传播；保留记忆载体会明显抬高第二代残留。", source: "arXiv", url: "https://arxiv.org/abs/2612.47006", hot: true },
+    { rank: 3, category: "研究", title: "VLM 能把秘密藏进图片", summary: "研究发现视觉代理可在 SVG 图形中隐藏自然语言或随机字符串，其他代理能在没有预设编码的情况下部分恢复。", impact: "图像工作流也存在隐蔽的代理间通信通道，内容审计应覆盖视觉载体而不只是文本和工具调用。", source: "arXiv", url: "https://arxiv.org/abs/2612.46990", hot: true },
+    { rank: 4, category: "工具", title: "自我改进代理完成脊柱干预", summary: "系统从公开多模态资料制定策略，在物理模拟中试验并改进工具，随后在离体人体标本上自主完成三种针刺脊柱干预。", impact: "无需专家示范或真实世界训练数据也能迁移到实体操作，但 23 次试验中的 91% 成功率仍需要更严格的安全验证。", source: "arXiv", url: "https://arxiv.org/abs/2612.46970", hot: true },
+    { rank: 5, category: "研究", title: "推理模型会被长输入稀释", summary: "四个推理模型在加入候选事实后多跳准确率下降 10.4–24.0 个百分点；只刷新少量相关 KV 行即可修复 86.6% 的误读。", impact: "上下文窗口变长不等于有效推理变强，按需刷新缓存可能在不增加缓存规模的情况下改善检索式推理。", source: "arXiv", url: "https://arxiv.org/abs/2612.46915" },
+    { rank: 6, category: "工具", title: "RoboX 把机器人策略端到端化", summary: "RoboX 用闭环规划、批量几何工具和反馈技能，让单个可训练 VLM 负责从感知到动作的决策。", impact: "相较 Codex，RoboX 将四个模拟器的零样本成功率从 75.8% 提到 90.0%，真实机器人从 60.0% 提到 88.0%。", source: "arXiv", url: "https://arxiv.org/abs/2612.46910", hot: true },
+    { rank: 7, category: "研究", title: "言语安全不等于行动安全", summary: "SESA Test 在 356 个可执行案例和 12 个模型上比较安全表态与原生执行，发现 60.8% 的确定性评估存在安全缺口。", impact: "对代理做安全对齐时，必须同时测量模型说了什么和通过工具实际做了什么，单看最终结果会漏掉不一致。", source: "arXiv", url: "https://arxiv.org/abs/2612.46899", hot: true },
+    { rank: 8, category: "研究", title: "TopoBound 让视觉模型理解路径拓扑", summary: "TopoBound 用拓扑软掩码突出真正连通的区域，并以过程监督和拓扑感知强化学习训练密集地图上的路径规划。", impact: "路线规划准确率最高提升 35.9 个百分点，说明把像素邻近改造成连通性表示能改善跨领域泛化。", source: "arXiv", url: "https://arxiv.org/abs/2612.46826" },
+    { rank: 9, category: "芯片", title: "REDKNOT-MLA 复用多代理深层状态", summary: "REDKNOT-MLA 针对多代理 DAG 中重复读取相同文件和检索文档的场景，复用跨前缀深层状态并部署在昇腾 950DT 集群。", impact: "论文称 44%–69% 的未缓存预填充 token 可共享，多代理编码任务的推理成本有望显著下降。", source: "arXiv", url: "https://arxiv.org/abs/2612.46785", hot: true },
+    { rank: 10, category: "研究", title: "不确定性驱动知识图谱推理", summary: "该方法按关系选择的不确定性动态分配探索预算，并把已验证的局部失败限制在当前查询和链路指纹内。", impact: "训练-free 代理可以少在明确关系上浪费调用，同时避免把一次失败错误地扩散成全局禁用规则。", source: "arXiv", url: "https://arxiv.org/abs/2612.46789" }
   ]
 };
